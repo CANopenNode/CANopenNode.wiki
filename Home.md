@@ -22,7 +22,7 @@
 ### Zephyr RTOS
 * CANopenNode integration with Zephyr RTOS
 * https://github.com/vestas-wind-systems/zephyr/tree/canopennode (for now)
-* Feature request: zephyrproject-rtos/zephyr#15278
+* Feature request: https://github.com/zephyrproject-rtos/zephyr/issues/15278
 * Status: Alpha
 * Features: SDO server demo for Zephyr RTOS (for now)
 * Development tools: Zephyr SDK
