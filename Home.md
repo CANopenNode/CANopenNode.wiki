@@ -18,3 +18,11 @@
 * Features: OD storage, SDO client demo for PIC32, error counters
 * Development tools: MPLAB X
 * Demo hardware: Explorer 16 from Microchip
+
+### Zephyr RTOS
+* CANopenNode integration with Zephyr RTOS
+* https://github.com/vestas-wind-systems/zephyr/tree/canopennode (for now)
+* Status: Alpha
+* Features: SDO server demo for Zephyr RTOS (for now)
+* Development tools: Zephyr SDK
+* Demo hardware: Any development board with CAN interface and Zephyr support (see https://docs.zephyrproject.org/latest/boards/index.html)
