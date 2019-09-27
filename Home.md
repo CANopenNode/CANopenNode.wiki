@@ -24,6 +24,6 @@
 * https://github.com/vestas-wind-systems/zephyr/tree/canopennode (for now)
 * Feature request: https://github.com/zephyrproject-rtos/zephyr/issues/15278
 * Status: Alpha
-* Features: SDO server demo for Zephyr RTOS (for now)
+* Features: OD storage, SDO server demo for Zephyr RTOS
 * Development tools: Zephyr SDK
 * Demo hardware: Any development board with CAN interface and Zephyr support (see https://docs.zephyrproject.org/latest/boards/index.html)
