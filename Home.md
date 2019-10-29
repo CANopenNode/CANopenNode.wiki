@@ -27,3 +27,11 @@
 * Features: OD storage, LED indicators, SDO server demo for Zephyr RTOS
 * Development tools: Zephyr SDK
 * Demo hardware: Any development board with CAN interface and Zephyr support (see https://docs.zephyrproject.org/latest/boards/index.html)
+
+### Mbed-os RTOS + STM32 F091RC
+* CANopenNode integration with Mbed-os RTOS
+* https://github.com/Alphatronics/mbed-os-example-canopen
+* Status: Stable
+* Features: OD storage, GPIO
+* Development tools: Mbed CLI (, gcc 7)
+* Demo hardware: STM32 Nucleo F091RC (or similar) development board with CAN interface (see https://os.mbed.com/platforms/ST-Nucleo-F091RC)
