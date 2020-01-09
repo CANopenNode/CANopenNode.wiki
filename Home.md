@@ -35,3 +35,16 @@
 * Features: OD storage, GPIO
 * Development tools: Mbed CLI (, gcc 7)
 * Demo hardware: STM32 Nucleo F091RC (or similar) development board with CAN interface (see https://os.mbed.com/platforms/ST-Nucleo-F091RC)
+
+### Retired
+Here are listed old known implementations with unknown status and support.
+* Driver files will be removed from CANopenNode, example project may be made for each device:
+  * LPC1768 (MBED) (released in 2016) [known example from 2016](https://github.com/exmachina-dev/CANopenMbed)
+  * RTOS eCos ([released in 2013, old repo](http://sourceforge.net/p/canopennode/code_complete/))
+  * Atmel SAM3X ([released in old repo](http://sourceforge.net/p/canopennode/code_complete/))
+  * ST STM32 ([released in old repo](http://sourceforge.net/p/canopennode/code_complete/))
+  * NXP LPC177x_8x ([released in old repo](http://sourceforge.net/p/canopennode/code_complete/))
+  * Freescale MCF5282 ([released in old repo](http://sourceforge.net/p/canopennode/code_complete/))
+* BECK IPC Embedded Web-Controller SC243 ([last release 2015, old repo](http://sourceforge.net/p/canopennode/code_complete/))
+* AD ADSP-CM408 mixed signal controller Contributed by Analog devices, Inc. ([released in 2014](http://sourceforge.net/projects/canopennode-for-adsp-cm408f/))
+* Microchip PIC18F ([last release 2006](https://sourceforge.net/projects/canopennode/files/canopennode/))
