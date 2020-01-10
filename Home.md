@@ -1,7 +1,9 @@
-# Welcome to the CANopenNode wiki!
+# CANopenNode Wiki
+Please feel free to edit this wiki. Any topics on CANopen are welcome, but please keep quality.
 
-
-## Implementations on different microcontrollers
+## Implementation on different devices
+With CANopenNode there are possible many different implementations on many different hardware, with many different development tools, by many different developers. It is not possible for single project maintainer to keep all the hardware interfaces updated. For that reason all hardware specific files are not part of the CANopenNode project.
+Any developer, who wish to cooperate and share his device or microcontroller implementation, should follow the [Note for contributors](https://github.com/CANopenNode/CANopenNode#note-for-contributors)
 
 ### Linux
 * _CANopenSocket_ - CANopen implementation for Linux SocketCAN with master command interface.
@@ -35,6 +37,14 @@
 * Features: OD storage, GPIO
 * Development tools: Mbed CLI (, gcc 7)
 * Demo hardware: STM32 Nucleo F091RC (or similar) development board with CAN interface (see https://os.mbed.com/platforms/ST-Nucleo-F091RC)
+
+### Kinetis K20 (ARM)
+* CANopenNode driver for Teensy3 (Kinetis K20 ARM)
+* https://github.com/c0d3runn3r/CANopenNode/tree/add-k20-driver, https://github.com/CANopenNode/CANopenNode/pull/28
+* Status: outdated, still integrated into CANopenNode. Must be separated - start new project with driver and example, then include CANopenNode as a git submodule. 
+* Features: ?
+* Development tools: (see [readme](https://github.com/c0d3runn3r/CANopenNode/tree/add-k20-driver/stack/ARM_Kinetis_K20_teensy))
+* Demo hardware: Teensyduino, [Teensy3](https://www.pjrc.com/store/teensy32.html)
 
 ### Retired
 Here are listed old known implementations with unknown status and support.
