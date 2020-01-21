@@ -30,12 +30,12 @@ Any developer, who wish to cooperate and share his device or microcontroller imp
 * Development tools: Zephyr SDK
 * Demo hardware: Any development board with CAN interface and Zephyr support (see https://docs.zephyrproject.org/latest/boards/index.html)
 
-### Mbed-os RTOS + STM32 F091RC
+### Mbed-os RTOS + STM32 (F091RC, L496ZG)
 * CANopenNode integration with Mbed-os RTOS
 * https://github.com/Alphatronics/mbed-os-example-canopen
 * Status: Stable
-* Features: OD storage, GPIO
-* Development tools: Mbed CLI (, gcc 7)
+* Features: OD storage, LED indicators, GPIO
+* Development tools: Mbed CLI (gcc 7)
 * Demo hardware: STM32 Nucleo F091RC (or similar) development board with CAN interface (see https://os.mbed.com/platforms/ST-Nucleo-F091RC)
 
 ### Kinetis K20 (ARM)
