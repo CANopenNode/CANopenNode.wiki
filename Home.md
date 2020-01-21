@@ -23,9 +23,9 @@ Any developer, who wish to cooperate and share his device or microcontroller imp
 
 ### Zephyr RTOS
 * CANopenNode integration with Zephyr RTOS
-* https://github.com/vestas-wind-systems/zephyr/tree/canopennode (for now)
-* Feature request: https://github.com/zephyrproject-rtos/zephyr/issues/15278
-* Status: Alpha
+* https://github.com/zephyrproject-rtos/zephyr/tree/master/subsys/canbus/canopen
+* Example integration: https://docs.zephyrproject.org/latest/samples/subsys/canbus/canopen/README.html
+* Status: stable
 * Features: OD storage, LED indicators, SDO server demo for Zephyr RTOS
 * Development tools: Zephyr SDK
 * Demo hardware: Any development board with CAN interface and Zephyr support (see https://docs.zephyrproject.org/latest/boards/index.html)
